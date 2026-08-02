@@ -3,7 +3,7 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=fcojefersonpontes" alt="fcojefersonpontes" /></a> </p>
 
-- 🌱 I’m currently learning **Data Engineering**
+- **Data Engineer**
 
 - Philosophy **"In God We Trust, All Others Bring Data"**
 
