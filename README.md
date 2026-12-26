@@ -73,10 +73,5 @@ Trabalho com dados desde 2021, sempre no grupo Afya. Comecei com migração de d
 ## Estatísticas
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=fcojefersonpontes&show_icons=true&locale=pt-br" alt="Estatísticas do GitHub" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=fcojefersonpontes&layout=compact&locale=pt-br" alt="Linguagens mais usadas" />
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com/?user=fcojefersonpontes&locale=pt_BR" alt="Sequência de contribuições" />
 </p>
