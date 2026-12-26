@@ -1,37 +1,82 @@
 <h1 align="center">Olá, eu sou Jeferson Pontes</h1>
-<h3 align="center">Engenheiro de Computação - UFC || Data Driven Culture</h3>
+<h3 align="center">Engenheiro de Dados Sênior na Afya · Databricks · dbt · SQL · Python · Power BI</h3>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=fcojefersonpontes" alt="fcojefersonpontes" /></a> </p>
-
-- **Data Engineer**
-
-- Philosophy **"In God We Trust, All Others Bring Data"**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/francisco-jeferson-da-silveira-pontes-514678171/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/francisco-jeferson-da-silveira-pontes-514678171/" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/francisco-jeferson-da-silveira-pontes-514678171/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://azure.microsoft.com/en-in/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://cassandra.apache.org/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/apache_cassandra/apache_cassandra-icon.svg" alt="cassandra" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/django/django-original.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://dotnet.microsoft.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://heroku.com" target="_blank"> <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+## Sobre mim
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=fcojefersonpontes&show_icons=true&locale=en&layout=compact" alt="fcojefersonpontes" /></p>
+Sou engenheiro de dados e trabalho para que as áreas de negócio tenham dados confiáveis para tomar decisões.
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=fcojefersonpontes&show_icons=true&locale=en" alt="fcojefersonpontes" /></p>
+Trabalho com dados desde 2021, sempre no grupo Afya. Comecei com migração de dados e ETL na iClinic. Na Medical Harbour, construí do zero a estrutura de dados e todos os painéis da empresa. Hoje sou engenheiro de dados sênior na Afya, nos projetos de lakehouse das áreas corporativa e educacional, em Databricks e dbt Core: da integração dos sistemas de origem até os dados prontos para consumo em BI e IA.
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=fcojefersonpontes&" alt="fcojefersonpontes" /></p>
+- 🏗️ Modelagem de dados de diversas fontes (ERP, sistemas SaaS, planilhas e bases históricas) em arquitetura medallion para Lakehouse e Data Warehouse
+- 📐 Metric Views no Unity Catalog: uma definição única de cada indicador, usada no Power BI e no AI/BI
+- ✅ Qualidade e governança: testes de dados, mascaramento de dados sensíveis e CI/CD com Databricks Asset Bundles, sqlfluff e pre-commit
+- 🤖 IA aplicada ao trabalho do time: skills para assistentes de IA que padronizam tarefas recorrentes e documentação de modelos gerada com LLM
 
-<!--
-**fcojefersonpontes/fcojefersonpontes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> *"In God we trust, all others bring data."*
 
-Here are some ideas to get you started:
+## Trajetória
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Período | Cargo | Empresa |
+|---|---|---|
+| nov/2026 – atual | Engenheiro de Dados Sênior | Afya |
+| ago/2025 – out/2026 | Engenheiro de Dados Pleno | Afya |
+| set/2024 – jul/2025 | Engenheiro de Dados Pleno | Medical Harbour (grupo Afya) |
+| fev/2023 – ago/2024 | Engenheiro de Dados Júnior | Medical Harbour (grupo Afya) |
+| ago/2022 – jan/2023 | Desenvolvedor ETL | iClinic (grupo Afya) |
+| set/2021 – jul/2022 | Desenvolvedor ETL (estágio) | iClinic (grupo Afya) |
+
+## Formação
+
+- 🎓 **Especialização em Engenharia de Dados** — Faculdade Facint, em parceria com a Data Science Academy (2025 – 2026, 424 h)
+- 🎓 **Bacharelado em Engenharia da Computação** — Universidade Federal do Ceará (UFC)
+
+## Stack
+
+**Plataforma e transformação**
+
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white)
+![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white)
+![Apache Spark](https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
+![Apache Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white)
+
+**Linguagens e bancos**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Amazon Redshift](https://img.shields.io/badge/Redshift-8C4FFF?style=flat-square&logo=amazonredshift&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+
+**Nuvem, BI e engenharia**
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+## Projeto em destaque
+
+**[MD tool](https://github.com/fcojefersonpontes/md-tool)** — extensão open source (MIT) para o VS Code que apoia a documentação de modelos de dados: regras de negócio, dicionários de dados e diagramas de relacionamento escritos no mesmo editor do código, com pré-visualização ao vivo (KaTeX e Mermaid) e exportação para PDF e RTF sem navegador, Pandoc ou LaTeX. Feita em TypeScript.
+
+[![Repositório](https://img.shields.io/badge/GitHub-md--tool-181717?style=flat-square&logo=github)](https://github.com/fcojefersonpontes/md-tool)
+[![VS Code Marketplace](https://img.shields.io/visual-studio-marketplace/v/JefersonPontes.md-tool?style=flat-square&label=VS%20Code%20Marketplace&color=007ACC)](https://marketplace.visualstudio.com/items?itemName=JefersonPontes.md-tool)
+[![Instalações](https://img.shields.io/visual-studio-marketplace/i/JefersonPontes.md-tool?style=flat-square&label=instala%C3%A7%C3%B5es)](https://marketplace.visualstudio.com/items?itemName=JefersonPontes.md-tool)
+
+## Estatísticas
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=fcojefersonpontes&show_icons=true&locale=pt-br" alt="Estatísticas do GitHub" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=fcojefersonpontes&layout=compact&locale=pt-br" alt="Linguagens mais usadas" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=fcojefersonpontes&locale=pt_BR" alt="Sequência de contribuições" />
+</p>
