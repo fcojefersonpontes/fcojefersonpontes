@@ -64,7 +64,7 @@ Trabalho com dados desde 2021, sempre no grupo Afya. Comecei com migração de d
 
 ## Projetos em destaque
 
-**[DBML Preview](https://github.com/fcojefersonpontes/dbml-preview)** — extensão open source (MIT) para o VS Code que transforma arquivos `.dbml` em diagramas entidade-relacionamento interativos: tabelas por schema, grupos coloridos, cardinalidade nas relações, navegação até a definição no código e exportação para SVG. O modo de foco isola uma tabela e as tabelas ligadas a ela, para explorar esquemas estrela e floco de neve dentro de modelos grandes de Data Warehouse. Feita em TypeScript.
+**[DBML Preview](https://github.com/fcojefersonpontes/dbml-preview)** — extensão open source (MIT) para o VS Code que criei a partir da minha experiência na modelagem de Data Warehouses, para apoiar o desenho e o desenvolvimento dos modelos dimensionais documentados em DBML. Transforma arquivos `.dbml` em diagramas entidade-relacionamento interativos, com tabelas por schema, grupos coloridos, cardinalidade nas relações, navegação até a definição no código e exportação para SVG. O modo de foco isola uma fato ou dimensão e as tabelas ligadas a ela, para explorar esquemas estrela e floco de neve dentro de modelos grandes. Feita em TypeScript.
 
 [![Repositório](https://img.shields.io/badge/GitHub-dbml--preview-181717?style=flat-square&logo=github)](https://github.com/fcojefersonpontes/dbml-preview)
 [![VS Code Marketplace](https://img.shields.io/visual-studio-marketplace/v/JefersonPontes.dbml-preview?style=flat-square&label=VS%20Code%20Marketplace&color=007ACC)](https://marketplace.visualstudio.com/items?itemName=JefersonPontes.dbml-preview)
