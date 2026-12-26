@@ -62,7 +62,13 @@ Trabalho com dados desde 2021, sempre no grupo Afya. Comecei com migração de d
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-## Projeto em destaque
+## Projetos em destaque
+
+**[DBML Preview](https://github.com/fcojefersonpontes/dbml-preview)** — extensão open source (MIT) para o VS Code que transforma arquivos `.dbml` em diagramas entidade-relacionamento interativos: tabelas por schema, grupos coloridos, cardinalidade nas relações, navegação até a definição no código e exportação para SVG. O modo de foco isola uma tabela e as tabelas ligadas a ela, para explorar esquemas estrela e floco de neve dentro de modelos grandes de Data Warehouse. Feita em TypeScript.
+
+[![Repositório](https://img.shields.io/badge/GitHub-dbml--preview-181717?style=flat-square&logo=github)](https://github.com/fcojefersonpontes/dbml-preview)
+[![VS Code Marketplace](https://img.shields.io/visual-studio-marketplace/v/JefersonPontes.dbml-preview?style=flat-square&label=VS%20Code%20Marketplace&color=007ACC)](https://marketplace.visualstudio.com/items?itemName=JefersonPontes.dbml-preview)
+[![Instalações](https://img.shields.io/visual-studio-marketplace/i/JefersonPontes.dbml-preview?style=flat-square&label=instala%C3%A7%C3%B5es)](https://marketplace.visualstudio.com/items?itemName=JefersonPontes.dbml-preview)
 
 **[MD tool](https://github.com/fcojefersonpontes/md-tool)** — extensão open source (MIT) para o VS Code que apoia a documentação de modelos de dados: regras de negócio, dicionários de dados e diagramas de relacionamento escritos no mesmo editor do código, com pré-visualização ao vivo (KaTeX e Mermaid) e exportação para PDF e RTF sem navegador, Pandoc ou LaTeX. Feita em TypeScript.
 
