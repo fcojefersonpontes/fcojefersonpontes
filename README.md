@@ -73,5 +73,16 @@ Trabalho com dados desde 2021, sempre no grupo Afya. Comecei com migração de d
 ## Estatísticas
 
 <p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/3-stats.svg" />
+    <img height="180" src="./profile-summary-card-output/github/3-stats.svg" alt="Estatísticas do GitHub" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/2-most-commit-language.svg" />
+    <img height="180" src="./profile-summary-card-output/github/2-most-commit-language.svg" alt="Linguagens com mais commits" />
+  </picture>
+</p>
+
+<p align="center">
   <img src="https://streak-stats.demolab.com/?user=fcojefersonpontes&locale=pt_BR" alt="Sequência de contribuições" />
 </p>
